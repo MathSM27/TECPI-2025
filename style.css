@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 120px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    background-color: #17458f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    height: 100px;
+    color: white;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img {
+    height: 80px;
+    width: 80px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu li a:hover {
+    color: #03a8e8;
+}
+
+#capa {
+    position: relative;
+    background-image: url('img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    overflow: hidden;
+}
+
+#capa .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+#capa .conteudo-capa {
+    position: relative;
+    z-index: 2;
+}
+
+#capa h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#capa p {
+    font-size: 21px;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#div1 {
+    padding: 60px 40px;
+    background-color: #ffffff;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+#div1 h2 {
+    margin-top: 40px;
+    font-size: 32px;
+    color: #17458f;
+}
+
+#div1 p {
+    margin-top: 15px;
+    text-align: justify;
+}
+
+#projetos {
+    padding: 60px 40px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+#projetos h2 {
+    font-size: 40px;
+    color: #17458f;
+    margin-bottom: 20px;
+}
+
+#projetos > p {
+    font-size: 19px;
+    line-height: 26px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.projeto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+}
+
+.projeto img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.texto-projeto {
+    max-width: 500px;
+    text-align: left;
+}
+
+.texto-projeto h3 {
+    font-size: 29px;
+    color: #17458f;
+    margin-bottom: 10px;
+}
+
+.texto-projeto p {
+    font-size: 18px;
+    line-height: 26px;
+}
+
+
+#instagram {
+    background-color: #17458f;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#instagram h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#instagram p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.botao-instagram {
+    background-color: #03a8e8;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.botao-instagram:hover {
+    background-color: #008bc2;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        height: 120px;
+        padding: 20px 15px;
+        align-items: flex-start;
+    }
+
+    .logo-container {
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #navm {
+        visibility: hidden;
+    }
+
+    #capa {
+        padding: 40px 20px;
+    }
+
+    #capa h1 {
+        font-size: 32px;
+    }
+
+    #capa p {
+        font-size: 18px;
+    }
+
+    #div1 {
+        padding: 40px 20px;
+        font-size: 16px;
+    }
+
+    #div1 h2 {
+        font-size: 28px;
+    }
+
+    #projetos {
+        padding: 40px 20px;
+    }
+
+    #projetos h2 {
+        font-size: 32px;
+    }
+
+    #projetos > p {
+        font-size: 17px;
+    }
+
+    .projeto {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .texto-projeto {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .texto-projeto h3 {
+        font-size: 24px;
+    }
+
+    .texto-projeto p {
+        font-size: 16px;
+    }
+
+    #instagram {
+        padding: 40px 20px;
+    }
+
+    #instagram h2 {
+        font-size: 32px;
+    }
+
+    #instagram p {
+        font-size: 17px;
+    }
+
+    .botao-instagram {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
